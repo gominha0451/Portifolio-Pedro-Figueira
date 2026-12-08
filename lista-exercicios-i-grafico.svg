@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title description">
+  <title id="title">Avaliação em grupo</title>
+  <desc id="description">Gráfico de barras com as categorias cabe na diária, revisar cronograma e replanejar.</desc>
+  <rect width="800" height="600" rx="18" fill="#f4f6fa"/>
+  <text x="64" y="86" fill="#101726" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700">Avaliação em grupo</text>
+  <text x="64" y="126" fill="#536176" font-family="Arial, Helvetica, sans-serif" font-size="18">Respostas por categoria</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#26354b">
+    <text x="64" y="214">Cabe na diária</text>
+    <text x="64" y="334">Revisar cronograma</text>
+    <text x="64" y="454">Replanejar</text>
+  </g>
+  <g fill="#c6cdd9">
+    <rect x="64" y="232" width="672" height="34" rx="6"/>
+    <rect x="64" y="352" width="672" height="34" rx="6"/>
+    <rect x="64" y="472" width="672" height="34" rx="6"/>
+  </g>
+  <g fill="#2b3e5e">
+    <rect x="64" y="232" width="220" height="34" rx="6"/>
+    <rect x="64" y="352" width="107" height="34" rx="6"/>
+    <rect x="64" y="472" width="672" height="34" rx="6"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#101726">
+    <text x="298" y="256">88</text>
+    <text x="185" y="376">43</text>
+    <text x="704" y="496" text-anchor="end" fill="#ffffff">269</text>
+  </g>
+  <text x="64" y="552" fill="#536176" font-family="Arial, Helvetica, sans-serif" font-size="15">Dados do gráfico incluído na planilha</text>
+</svg>
